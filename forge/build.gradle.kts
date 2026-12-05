@@ -28,8 +28,9 @@ extensions.configure<ModDevExtension> {
 		register("badoptimizations") {
 			modSourceSets.add(sourceSets.main)
 			if(!obfuscated) {
-				// needed so runClient picks up the mixin file
+				// needed so runClient picks up stuff
 				modSourceSets.add(project(":common").sourceSets.main)
+				modSourceSets.add(project(":versionCommon").sourceSets.main)
 			}
 		}
 	}
