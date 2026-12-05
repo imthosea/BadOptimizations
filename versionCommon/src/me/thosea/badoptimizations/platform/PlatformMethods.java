@@ -54,7 +54,7 @@ public interface PlatformMethods {
 		String clazz;
 		if(serviceName.contains("Fabric")) {
 			clazz = fabricMethods;
-		} else if(serviceName.contains("ModLauncher")) {
+		} else if(serviceName.contains("ModLauncher") || serviceName.contains("FML")) {
 			clazz = forgeMethods;
 		} else if(BadReflection.getClass("net.fabricmc.loader.api.FabricLoader") != null) {
 			// we can't rely on this alone because of that one fabric-on-forge mod
