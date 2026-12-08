@@ -6,7 +6,6 @@ import me.thosea.badoptimizations.hook.CacheHooks.CacheHookEntry;
 import me.thosea.badoptimizations.hook.HookCreator;
 import me.thosea.badoptimizations.platform.PlatformMethods;
 import net.neoforged.api.distmarker.Dist;
-import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 import net.neoforged.fml.loading.FMLPaths;
 import net.neoforged.fml.loading.LoadingModList;
@@ -29,9 +28,9 @@ import static me.thosea.badoptimizations.config.Config.LOGGER;
 public final class ForgePlatformMethods implements PlatformMethods {
 	@Override
 	public String getVersion() {
-		return ModList.get().getModContainerById("badoptimizations")
-				.map(mod -> mod.getModInfo().getVersion().toString())
-				.orElse("[unknown version]");
+		return FMLLoader.getCurrent().getLoadingModList()
+				.getModFileById("badoptimizations")
+				.versionString();
 	}
 
 	@Override
