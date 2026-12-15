@@ -15,9 +15,7 @@ public final class MixinClientPacketListener {
 
 	@Inject(method = "handleLogin", at = @At("RETURN"))
 	private void onLogin(CallbackInfo ci) {
-		var msg = Component.literal(
-				"Your badoptimizations.txt has errors, please fix or delete it and restart the game."
-		);
+		var msg = Component.translatable("badoptimizations.message.config_error");
 		bo$chat.addClientSystemMessage(msg);
 	}
 }
