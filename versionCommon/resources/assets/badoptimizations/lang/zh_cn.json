@@ -1,0 +1,4 @@
+{
+  "badoptimizations.message.config_error": "你的 badoptimizations.txt 存在错误，请修复或删除该文件并重启游戏。",
+  "modmenu.descriptionTranslation.badoptimizations": "专注于渲染之外各项优化的模组"
+}

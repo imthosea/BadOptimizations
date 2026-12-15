@@ -1,0 +1,4 @@
+{
+  "badoptimizations.message.config_error": "Your badoptimizations.txt has errors, please fix or delete it and restart the game.",
+  "modmenu.descriptionTranslation.badoptimizations": "Optimization mod that focuses on things other than rendering"
+}
