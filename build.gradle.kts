@@ -73,14 +73,8 @@ val setupMonoJar = tasks.register<Sync>("setupMonoJar") {
 	val obfuscated = branch.versions.isObfuscated.get().toBooleanStrict()
 
 	fun remap(name: String, project: String): String {
-		val noRemap = arrayOf(
-			"me/thosea/badoptimizations/config/",
-			"me/thosea/badoptimizations/hook/",
-			"me/thosea/badoptimizations/platform/",
-			"me/thosea/badoptimizations/reflect/",
-			"me/thosea/badoptimizations/${project}/"
-		)
-		return if(noRemap.any { name.startsWith(it) }) {
+		return if(name.startsWith("me/thosea/badoptimizations/vcommon/")
+				|| name.startsWith("me/thosea/badoptimizations/${project}/")) {
 			name
 		} else {
 			name.replaceFirst("me/thosea/badoptimizations/", "me/thosea/badoptimizations/${project}/")

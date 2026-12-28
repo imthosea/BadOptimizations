@@ -1,4 +1,4 @@
-package me.thosea.badoptimizations.config;
+package me.thosea.badoptimizations.vcommon.config;
 
 import java.io.InputStream;
 import java.io.StringReader;
@@ -6,8 +6,8 @@ import java.nio.file.Files;
 import java.util.Properties;
 import java.util.function.Function;
 
-import static me.thosea.badoptimizations.config.Config.FILE;
-import static me.thosea.badoptimizations.config.Config.LOGGER;
+import static me.thosea.badoptimizations.vcommon.config.Config.FILE;
+import static me.thosea.badoptimizations.vcommon.config.Config.LOGGER;
 
 // first package private ever used in history?
 final class ConfigLoader {

@@ -1,4 +1,4 @@
-package me.thosea.badoptimizations.platform;
+package me.thosea.badoptimizations.vcommon.platform;
 
 @SuppressWarnings("unused")
 public final class BadMcVersion {

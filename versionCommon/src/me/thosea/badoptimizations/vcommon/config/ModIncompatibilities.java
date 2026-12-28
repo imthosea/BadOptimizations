@@ -1,14 +1,14 @@
-package me.thosea.badoptimizations.config;
+package me.thosea.badoptimizations.vcommon.config;
 
-import me.thosea.badoptimizations.platform.BadMcVersion;
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.platform.BadMcVersion;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import static me.thosea.badoptimizations.config.Config.LOGGER;
+import static me.thosea.badoptimizations.vcommon.config.Config.LOGGER;
 
 public final class ModIncompatibilities {
 	public static final String KEY = "badoptimizations:incompatibilities";

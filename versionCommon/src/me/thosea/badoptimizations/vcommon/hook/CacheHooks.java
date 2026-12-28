@@ -1,14 +1,14 @@
-package me.thosea.badoptimizations.hook;
+package me.thosea.badoptimizations.vcommon.hook;
 
-import me.thosea.badoptimizations.config.Config;
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.config.Config;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.BooleanSupplier;
 
-import static me.thosea.badoptimizations.config.Config.LOGGER;
+import static me.thosea.badoptimizations.vcommon.config.Config.LOGGER;
 
 /**
  * Some mods add extra conditions that could cause the lightmap or sky color to change

@@ -1,7 +1,7 @@
-package me.thosea.badoptimizations.platform;
+package me.thosea.badoptimizations.vcommon.platform;
 
-import me.thosea.badoptimizations.hook.CacheHooks.CacheHookEntry;
-import me.thosea.badoptimizations.reflect.BadReflection;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks.CacheHookEntry;
+import me.thosea.badoptimizations.vcommon.reflect.BadReflection;
 
 import java.io.IOException;
 import java.io.InputStream;

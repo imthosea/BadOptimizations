@@ -1,4 +1,4 @@
-package me.thosea.badoptimizations.reflect;
+package me.thosea.badoptimizations.vcommon.reflect;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

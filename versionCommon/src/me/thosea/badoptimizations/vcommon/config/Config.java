@@ -1,6 +1,6 @@
-package me.thosea.badoptimizations.config;
+package me.thosea.badoptimizations.vcommon.config;
 
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
