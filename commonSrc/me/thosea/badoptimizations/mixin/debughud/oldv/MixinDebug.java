@@ -1,7 +1,7 @@
 package me.thosea.badoptimizations.mixin.debughud.oldv;
 
-import me.thosea.badoptimizations.platform.PlatformMethods;
 import me.thosea.badoptimizations.utils.BadVersionHacks;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import net.minecraft.client.gui.components.debug.DebugScreenDisplayer;
 import net.minecraft.client.gui.components.debug.DebugScreenEntries;
 import net.minecraft.client.gui.components.debug.DebugScreenEntry;

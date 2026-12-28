@@ -1,6 +1,6 @@
 package me.thosea.badoptimizations.mixin.debughud.newv;
 
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import net.minecraft.client.core.registries.ClientRegistries;
 import net.minecraft.client.gui.components.debug.DebugGroups;
 import net.minecraft.client.gui.components.debug.DebugScreenDisplayer;

@@ -1,8 +1,8 @@
 package me.thosea.badoptimizations.utils;
 
 import com.mojang.blaze3d.Blaze3D;
-import me.thosea.badoptimizations.platform.BadMcVersion;
-import me.thosea.badoptimizations.reflect.BadReflection;
+import me.thosea.badoptimizations.vcommon.platform.BadMcVersion;
+import me.thosea.badoptimizations.vcommon.reflect.BadReflection;
 import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Gui;

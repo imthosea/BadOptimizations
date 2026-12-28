@@ -1,7 +1,7 @@
 package me.thosea.badoptimizations.screen;
 
-import me.thosea.badoptimizations.config.Config;
 import me.thosea.badoptimizations.utils.BadVersionHacks;
+import me.thosea.badoptimizations.vcommon.config.Config;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
