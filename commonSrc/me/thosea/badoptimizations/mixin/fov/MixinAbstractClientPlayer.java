@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(AbstractClientPlayer.class)
 public final class MixinAbstractClientPlayer {
-	private static final Options bo$options = Minecraft.getInstance().options;
+	private final Options bo$options = Minecraft.getInstance().options;
 
 	// don't do unneeded FOV calculations
 	@Inject(method = "getFieldOfViewModifier", at = @At("HEAD"), cancellable = true)
@@ -27,4 +27,6 @@ public final class MixinAbstractClientPlayer {
 			);
 		}
 	}
+
+	private MixinAbstractClientPlayer() {}
 }
