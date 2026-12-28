@@ -1,5 +1,4 @@
-This patch is for 26.1-4 only.
-
-Version 3.0.2:
-- Fix crash on Neo 26.4 beta
-- Mark as supported for 26.4
+Version 3.0.3:
+- Fix compat with Puzzles Lib
+- Moved some packages around
+- (26.1-4) Clicking the config button in flatpak on linux will now use `xdg-open` directly due to what I think(?) is a bug in SDL
