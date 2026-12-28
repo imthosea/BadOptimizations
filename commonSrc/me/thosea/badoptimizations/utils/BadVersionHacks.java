@@ -1,7 +1,7 @@
 package me.thosea.badoptimizations.utils;
 
-import me.thosea.badoptimizations.platform.BadMcVersion;
-import me.thosea.badoptimizations.reflect.BadReflection;
+import me.thosea.badoptimizations.vcommon.platform.BadMcVersion;
+import me.thosea.badoptimizations.vcommon.reflect.BadReflection;
 import net.minecraft.client.gui.components.debug.DebugScreenEntries;
 import net.minecraft.client.gui.components.debug.DebugScreenEntry;
 import net.minecraft.util.Mth;

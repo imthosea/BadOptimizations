@@ -1,10 +1,10 @@
 package me.thosea.badoptimizations.forge.platform;
 
-import me.thosea.badoptimizations.config.ModIncompatibilities;
-import me.thosea.badoptimizations.hook.CacheHooks;
-import me.thosea.badoptimizations.hook.CacheHooks.CacheHookEntry;
-import me.thosea.badoptimizations.hook.HookCreator;
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.config.ModIncompatibilities;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks.CacheHookEntry;
+import me.thosea.badoptimizations.vcommon.hook.HookCreator;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
@@ -22,7 +22,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.function.BooleanSupplier;
 
-import static me.thosea.badoptimizations.config.Config.LOGGER;
+import static me.thosea.badoptimizations.vcommon.config.Config.LOGGER;
 
 // when lucky block?
 @SuppressWarnings("unused")
