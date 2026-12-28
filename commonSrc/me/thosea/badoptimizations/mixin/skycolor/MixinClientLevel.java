@@ -1,11 +1,11 @@
 package me.thosea.badoptimizations.mixin.skycolor;
 
-import me.thosea.badoptimizations.config.Config;
-import me.thosea.badoptimizations.hook.CacheHooks;
 import me.thosea.badoptimizations.interfaces.BiomeSkyColorGetter;
-import me.thosea.badoptimizations.platform.BadMcVersion;
 import me.thosea.badoptimizations.utils.BadVersionHacks;
 import me.thosea.badoptimizations.utils.CommonColorFactors;
+import me.thosea.badoptimizations.vcommon.config.Config;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks;
+import me.thosea.badoptimizations.vcommon.platform.BadMcVersion;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.util.Mth;

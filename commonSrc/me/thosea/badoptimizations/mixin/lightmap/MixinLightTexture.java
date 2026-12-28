@@ -1,8 +1,8 @@
 package me.thosea.badoptimizations.mixin.lightmap;
 
-import me.thosea.badoptimizations.config.Config;
-import me.thosea.badoptimizations.hook.CacheHooks;
 import me.thosea.badoptimizations.utils.CommonColorFactors;
+import me.thosea.badoptimizations.vcommon.config.Config;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.DimensionSpecialEffects;
 import net.minecraft.client.renderer.GameRenderer;

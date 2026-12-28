@@ -1,6 +1,6 @@
 package me.thosea.badoptimizations.utils;
 
-import me.thosea.badoptimizations.reflect.BadReflection;
+import me.thosea.badoptimizations.vcommon.reflect.BadReflection;
 import net.minecraft.client.Minecraft;
 import net.minecraft.util.Mth;
 

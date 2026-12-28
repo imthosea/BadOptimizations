@@ -1,8 +1,8 @@
 package me.thosea.badoptimizations.utils;
 
-import me.thosea.badoptimizations.hook.CacheHooks;
-import me.thosea.badoptimizations.mixin.skycolor.MixinClientLevel;
 import me.thosea.badoptimizations.mixin.lightmap.MixinLightTexture;
+import me.thosea.badoptimizations.mixin.skycolor.MixinClientLevel;
+import me.thosea.badoptimizations.vcommon.hook.CacheHooks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 

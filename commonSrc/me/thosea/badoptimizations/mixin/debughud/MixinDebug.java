@@ -1,7 +1,7 @@
 package me.thosea.badoptimizations.mixin.debughud;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import me.thosea.badoptimizations.platform.PlatformMethods;
+import me.thosea.badoptimizations.vcommon.platform.PlatformMethods;
 import net.minecraft.client.gui.components.DebugScreenOverlay;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
