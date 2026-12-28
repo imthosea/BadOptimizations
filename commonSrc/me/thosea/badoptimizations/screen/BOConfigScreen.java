@@ -22,7 +22,7 @@ public final class BOConfigScreen extends Screen {
 		if(!Files.exists(Config.FILE)) {
 			Config.writeConfig(Config.generateConfig(/*values*/ null));
 		}
-		BadVersionHacks.openUri(Config.FILE.toUri());
+		BadVersionHacks.openUri(Config.FILE.normalize().toUri());
 		minecraft.setScreenAndShow(parent);
 	}
 }
