@@ -22,7 +22,7 @@ public final class BOConfigScreen extends Screen {
 		if(!Files.exists(Config.FILE)) {
 			Config.writeConfig(Config.generateConfig(/*values*/ null));
 		}
-		Util.getPlatform().openUri(Config.FILE.toUri());
+		Util.getPlatform().openUri(Config.FILE.normalize().toUri());
 		assert minecraft != null;
 		minecraft.setScreen(parent);
 	}
