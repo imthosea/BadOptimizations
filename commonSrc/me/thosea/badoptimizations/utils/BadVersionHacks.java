@@ -38,7 +38,7 @@ public final class BadVersionHacks {
 		}
 	}
 
-	// 26.1/2 -> EnvironmentAttribute<Integer>, 26.3 -> EnvironmentAttribute<Vector3fc>
+	// 26.1/2 -> EnvironmentAttribute<Integer>, 26.3+ -> EnvironmentAttribute<Vector3fc>
 	public static final boolean IS_SKY_COLOR_VEC =
 			((EnvironmentAttribute<?>) EnvironmentAttributes.SKY_LIGHT_COLOR)
 					.defaultValue() instanceof Vector3fc;

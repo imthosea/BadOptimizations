@@ -29,7 +29,7 @@ public abstract class MixinLightmapExtractor {
 
 	// 26.1/26.2
 	private int bo$lastSkyColor;
-	// 26.3
+	// 26.3+
 	// darnit, valhalla is so close...
 	private float bo$lastSkyColorR;
 	private float bo$lastSkyColorG;
