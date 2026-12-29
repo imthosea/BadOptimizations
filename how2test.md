@@ -19,7 +19,7 @@ bo.prismInstancesDir=C:\Users\YOU\AppData\Roaming\PrismLauncher\instances
 # macOS
 bo.prismInstancesDir=/Users/YOU/Library/Application Support/PrismLauncher/instances
 # Linux
-bo.prismInstancesDir=/home/YOU/.local/share/PrismLauncher
+bo.prismInstancesDir=/home/YOU/.local/share/PrismLauncher/instances
 # flatpak
 bo.prismInstancesDir=/home/YOU/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/instances
 ```
@@ -57,11 +57,11 @@ Look at `prismTests` in `branch/branch.versions.toml`:
 # each one is prefixed with "bo_", for example "bo_26.1fabric", "bo_26.3neo"
 # you can change this prefix by setting bo.prismBaseName in your properties
 # it defaults to bo_
-prismTests = "26.1fabric,26.1neo,26.2fabric,26.2neo,26.3fabric,26.3neo"
+prismTests = "26.1fabric,26.1neo,26.2fabric,26.2neo,26.3fabric,26.3neo,26.4fabric,26.4neo"
 ```
-That one, for example, means you'll need six instances, named `bo_26.1fabric`, `bo_26.1neo`, `bo_26.1fabric` and so on.  
+That one, for example, means you'll need eight instances, named `bo_26.1fabric`, `bo_26.1neo`, `bo_26.2fabric` and so on.  
 Make these instances in PrismLauncher with the correct version and loader:  
-<img src="asset-instances-26.1-3.png" alt="All six instances for this branch in PrismLauncher" width="450"/>  
+<img src="asset-instances-26.1-4.png" alt="All eight instances for this branch in PrismLauncher" width="450"/>  
 These are the instances you'd need if you were to test all branches:  
 <img src="asset-instances-all.png" alt="So many instances" width="450"/>  
 
